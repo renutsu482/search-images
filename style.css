@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100%;
+}
+
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+#searchInput{
+    width: 300px;
+    padding: 10px;
+    border: 2px black solid;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.button-wrapper{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    gap: 10px;
+}
+
+#searchButton, #clearButton{
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px 10px 5px 10px; 
+    border-radius: 6px;
+
+}
+
+#searchButton:hover, #clearButton:hover {
+    background-color: white;
+    color: red;
+    transition: all 0.3s ease-in-out;
+}
+
+.imagelist-wrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; /*sayfa taşarsa bir alt satıra geç */ 
+    justify-content: center;
+}
+
+.card {
+    margin:20px;
+    border: 1px solid grey;
+    padding: 15px;
+    border-radius: 6px;
+    
+}
